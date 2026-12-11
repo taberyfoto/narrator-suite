@@ -1,0 +1,1750 @@
+-- The C compiler identification is AppleClang 17.0.0.17000013
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring juceaide
+-- Building juceaide
+-- Exporting juceaide
+-- Testing juceaide
+-- Finished setting up juceaide
+-- Configuring done (48.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: /Users/runner/work/narrator-suite/narrator-suite/build
+[  2%] Building CXX object CMakeFiles/NarratorSuite.dir/Source/Parameters.cpp.o
+[  2%] Building CXX object CMakeFiles/NarratorSuite.dir/Source/PluginProcessor.cpp.o
+[  4%] Building CXX object CMakeFiles/NarratorSuite.dir/Source/PluginEditor.cpp.o
+[  6%] Building CXX object CMakeFiles/NarratorSuite.dir/Source/Presets.cpp.o
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginEditor.h:3:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:232:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:233:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:234:17)>' requested here
+  232 |     fadeModule (fGate, gOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:236:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:237:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:238:17)>' requested here
+  236 |     fadeModule (fEq, eqOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:243:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:244:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:245:17)>' requested here
+  243 |     fadeModule (fComp, cOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:247:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:248:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:249:17)>' requested here
+  247 |     fadeModule (fDeess, dOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+7 warnings generated.
+2 warnings generated.
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+[  8%] Building CXX object CMakeFiles/NarratorSuite.dir/Source/gui/EQGraph.cpp.o
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginEditor.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginEditor.h:3:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:232:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:233:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:234:17)>' requested here
+  232 |     fadeModule (fGate, gOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:236:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:237:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:238:17)>' requested here
+  236 |     fadeModule (fEq, eqOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:243:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:244:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:245:17)>' requested here
+  243 |     fadeModule (fComp, cOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:124:15: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  124 |     if (f.wet == target)
+      |         ~~~~~ ^  ~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:247:5: note: in instantiation of function template specialization 'ns::NarratorSuiteProcessor::fadeModule<(lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:248:17), (lambda at /Users/runner/work/narrator-suite/narrator-suite/Source/PluginProcessor.cpp:249:17)>' requested here
+  247 |     fadeModule (fDeess, dOn->load() > 0.5f, ch, numCh, n,
+      |     ^
+7 warnings generated.
+[  8%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 10%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+2 warnings generated.
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/EQGraph.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/EQGraph.h:3:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/../PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/gui/../dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/gui/../dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+[ 12%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+2 warnings generated.
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/EQGraph.cpp:1:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/EQGraph.h:3:
+In file included from /Users/runner/work/narrator-suite/narrator-suite/Source/gui/../PluginProcessor.h:7:
+/Users/runner/work/narrator-suite/narrator-suite/Source/gui/../dsp/ResonanceSuppressor.h:177:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |             ~~~~~~~~~~~~~~ ^  ~~~~~~~
+/Users/runner/work/narrator-suite/narrator-suite/Source/gui/../dsp/ResonanceSuppressor.h:177:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  177 |         if (settings.lowHz == lastLow && settings.highHz == lastHigh)
+      |                                          ~~~~~~~~~~~~~~~ ^  ~~~~~~~~
+2 warnings generated.
+[ 14%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 16%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 16%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 18%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+In file included from /Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm:35:
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:61:2: warning: This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [-W#pragma-messages]
+   61 |  JUCE_COMPILER_WARNING ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_core/system/juce_PlatformDefs.h:292:38: note: expanded from macro 'JUCE_COMPILER_WARNING'
+  292 |  #define JUCE_COMPILER_WARNING(msg)  _Pragma (JUCE_STRINGIFY (message (msg)))
+      |                                      ^
+<scratch space>:75:2: note: expanded from here
+   75 |  message ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+[ 20%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 22%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 24%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_1.c.o
+1 warning generated.
+[ 26%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_2.c.o
+[ 26%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_3.c.o
+[ 28%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libpng.c.o
+[ 30%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dec.c.o
+[ 32%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec.c.o
+In file included from /Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm:35:
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.cpp:61:2: warning: This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [-W#pragma-messages]
+   61 |  JUCE_COMPILER_WARNING ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_core/system/juce_PlatformDefs.h:292:38: note: expanded from macro 'JUCE_COMPILER_WARNING'
+  292 |  #define JUCE_COMPILER_WARNING(msg)  _Pragma (JUCE_STRINGIFY (message (msg)))
+      |                                      ^
+<scratch space>:292:2: note: expanded from here
+  292 |  message ("This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored")
+      |  ^
+[ 34%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec_avx2.c.o
+[ 34%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec_sse41.c.o
+[ 36%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc.c.o
+[ 38%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc_avx2.c.o
+[ 40%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc_sse41.c.o
+[ 42%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_enc.c.o
+[ 42%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_sharpyuv.c.o
+[ 44%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_utils.c.o
+[ 46%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_lunasvg.c.o
+[ 48%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 50%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+1 warning generated.
+[ 52%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 52%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_core/juce_core_zlib.c.o
+[ 54%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+[ 56%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 58%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 60%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 60%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 62%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 64%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 66%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_flac_1.c.o
+[ 68%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_flac_2.c.o
+[ 68%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_ogg.c.o
+[ 70%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_opus.c.o
+[ 72%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_opusfile.c.o
+[ 74%] Building C object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_vorbis.c.o
+[ 76%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 78%] Building CXX object CMakeFiles/NarratorSuite.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 78%] Linking CXX static library "NarratorSuite_artefacts/Release/libNarrator Suite_SharedCode.a"
+[ 78%] Built target NarratorSuite
+[ 80%] Generating NarratorSuite_artefacts/JuceLibraryCode/NarratorSuite_AU/PkgInfo
+[ 84%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 84%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 86%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 86%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 88%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 90%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 92%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 94%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 94%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 96%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 98%] Building CXX object CMakeFiles/NarratorSuite_AU.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+[100%] Linking CXX CFBundle shared module "NarratorSuite_artefacts/Release/AU/Narrator Suite.component/Contents/MacOS/Narrator Suite"
+[100%] Built target NarratorSuite_AU
+[  2%] Building VST3 manifest helper for NarratorSuite
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/runner/work/narrator-suite/narrator-suite/build/vst3_helpers/NarratorSuite
+make[4]: warning: jobserver unavailable: using -j1.  Add `+' to parent make rule.
+[ 80%] Built target NarratorSuite
+[ 50%] Building CXX object CMakeFiles/vst3_helper.dir/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp.o
+[100%] Linking CXX executable vst3_helper
+[100%] Built target vst3_helper
+[ 80%] Built target NarratorSuite_vst3_helper
+[ 82%] Generating NarratorSuite_artefacts/JuceLibraryCode/NarratorSuite_VST3/PkgInfo
+[ 84%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 86%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 86%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 88%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 90%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 92%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 92%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 94%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 96%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 98%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[100%] Building CXX object CMakeFiles/NarratorSuite_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+[100%] Linking CXX CFBundle shared module "NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3/Contents/MacOS/Narrator Suite"
+/Users/runner/work/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3: code object is not signed at all
+-- Replacing invalid signature with ad-hoc signature
+/Users/runner/work/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3: replacing existing signature
+removing moduleinfo.json
+creating /Users/runner/work/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3/Contents/Resources/moduleinfo.json
+[100%] Built target NarratorSuite_VST3
+[ 50%] Building CXX object CMakeFiles/dsp_tests.dir/tests/dsp_tests.cpp.o
+[100%] Linking CXX executable dsp_tests
+[100%] Built target dsp_tests
+[  2%] Building CXX object CMakeFiles/host_test.dir/tests/host_test.cpp.o
+[  5%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[  5%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+[  8%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+/Users/runner/work/narrator-suite/narrator-suite/tests/host_test.cpp:280:68: warning: 'createEditorIfNeeded' is deprecated: Prefer createEditorAndMakeActive() [-Wdeprecated-declarations]
+  280 |                 std::unique_ptr<juce::AudioProcessorEditor> ed (p->createEditorIfNeeded());
+      |                                                                    ^
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h:1062:7: note: 'createEditorIfNeeded' has been explicitly marked deprecated here
+ 1062 |     [[deprecated ("Prefer createEditorAndMakeActive()")]]
+      |       ^
+1 warning generated.
+/Users/runner/work/narrator-suite/narrator-suite/tests/host_test.cpp:280:68: warning: 'createEditorIfNeeded' is deprecated: Prefer createEditorAndMakeActive() [-Wdeprecated-declarations]
+  280 |                 std::unique_ptr<juce::AudioProcessorEditor> ed (p->createEditorIfNeeded());
+      |                                                                    ^
+/Users/runner/work/narrator-suite/narrator-suite/build/_deps/juce-src/modules/juce_audio_processors_headless/processors/juce_AudioProcessor.h:1062:7: note: 'createEditorIfNeeded' has been explicitly marked deprecated here
+ 1062 |     [[deprecated ("Prefer createEditorAndMakeActive()")]]
+      |       ^
+1 warning generated.
+[ 10%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 13%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 16%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 16%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 18%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 21%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 24%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 27%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_1.c.o
+[ 27%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_2.c.o
+[ 29%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libjpg_3.c.o
+[ 32%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libpng.c.o
+[ 35%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dec.c.o
+[ 37%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec.c.o
+[ 40%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec_avx2.c.o
+[ 40%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_dec_sse41.c.o
+[ 43%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc.c.o
+[ 45%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc_avx2.c.o
+[ 48%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_dsp_enc_sse41.c.o
+[ 51%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_enc.c.o
+[ 51%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_sharpyuv.c.o
+[ 54%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_libwebp_utils.c.o
+[ 56%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics_lunasvg.c.o
+[ 59%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 62%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+[ 62%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 64%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_core/juce_core_zlib.c.o
+[ 67%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+[ 70%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 72%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 75%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 75%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 78%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 81%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_flac_1.c.o
+[ 83%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_flac_2.c.o
+[ 86%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_ogg.c.o
+[ 86%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_opus.c.o
+[ 89%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_opusfile.c.o
+[ 91%] Building C object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats_vorbis.c.o
+[ 94%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 97%] Building CXX object CMakeFiles/host_test.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+[100%] Linking CXX executable host_test_artefacts/Release/host_test
+[100%] Built target host_test
+[EQ @ 44100 Hz]
+  ok:   processed response matches drawn curve (max err 0.0002 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ @ 48000 Hz]
+  ok:   processed response matches drawn curve (max err 0.0005 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ @ 96000 Hz]
+  ok:   processed response matches drawn curve (max err 0.0003 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ dynamic band]
+  ok:   loud 3 kHz tone reduced by full range: -9.00 dB
+  ok:   reported dynamic gain -9.00 dB
+  ok:   quiet tone unchanged: -0.000 dB change
+[Resonance suppressor]
+  ok:   fs 44100 q0: depth 0 is transparent, latency 512 (max err 2.4e-07)
+  ok:   fs 44100 q1: depth 0 is transparent, latency 1024 (max err 2.7e-07)
+  ok:   fs 44100 q2: depth 0 is transparent, latency 2048 (max err 4.2e-07)
+  ok:   fs 48000 q0: depth 0 is transparent, latency 512 (max err 2.4e-07)
+  ok:   fs 48000 q1: depth 0 is transparent, latency 1024 (max err 2.7e-07)
+  ok:   fs 48000 q2: depth 0 is transparent, latency 2048 (max err 4.2e-07)
+  ok:   fs 96000 q0: depth 0 is transparent, latency 1024 (max err 2.7e-07)
+  ok:   fs 96000 q1: depth 0 is transparent, latency 2048 (max err 4.2e-07)
+  ok:   fs 96000 q2: depth 0 is transparent, latency 4096 (max err 3.6e-07)
+  ok:   3 kHz resonance attenuated by 12.0 dB (depth 12)
+  ok:   max reduction respects depth (12.00 dB)
+  ok:   coloured noise without resonances: level change -0.17 dB
+  ok:   voice-like harmonics f0=110 Hz: max harmonic reduction 0.60 dB (at 330 Hz)
+  ok:   voice-like harmonics f0=220 Hz: max harmonic reduction 0.03 dB (at 440 Hz)
+  ok:   steep EQ edges (sensitivity 7, range 100 Hz-16 kHz): max reduction 2.00 dB (at 345 Hz)
+  ok:   voice with +9 dB resonance: reduced by 5.01 dB at the resonance
+  ok:   voice with resonance: rest of the spectrum changed by at most 0.00 dB
+[Limiter]
+  ok:   fs 44100: max output 0.70795 <= ceiling 0.70795
+  ok:   fs 48000: max output 0.70795 <= ceiling 0.70795
+  ok:   fs 96000: max output 0.70795 <= ceiling 0.70795
+  ok:   impulse below ceiling passes unchanged with latency 72 (found at 72)
+[Compressor / Expander / De-esser]
+  ok:   compressor: -10 dB sine, thr -20, 4:1 -> -17.56 dB (expected -17.5)
+  ok:   expander: -60 dB tone, thr -50, 2:1 -> -69.71 dB (expected about -70)
+  ok:   expander: loud tone passes unchanged (-20.000 dB)
+  ok:   de-esser: loud 9 kHz sibilance reduced to -16.30 dB (range 8)
+  ok:   de-esser: 500 Hz voice untouched (-10.000 dB)
+[Loudness meter]
+  ok:   fs 44100: EBU 1 kHz stereo -23 dBFS -> I = -22.99 LUFS
+  ok:   fs 44100: short term -22.99 LUFS
+  ok:   fs 48000: EBU 1 kHz stereo -23 dBFS -> I = -22.99 LUFS
+  ok:   fs 48000: short term -22.99 LUFS
+  ok:   fs 96000: EBU 1 kHz stereo -23 dBFS -> I = -23.01 LUFS
+  ok:   fs 96000: short term -23.01 LUFS
+  ok:   gating test (-36/-23/-36): I = -23.01 LUFS
+  ok:   noise floor -65.08 dB (expected about -65, digital silence ignored)
+  ok:   total RMS -23.01 dB (expected about -23)
+[Performance]
+  full chain, stereo, 8 bands (4 dynamic, 48 dB/oct cut), resonance HQ: 3.0% of one core (realtime factor 34x)
+
+ALL TESTS PASSED (0 failures)
+AU/Narrator Suite.component: replacing existing signature
+VST3/Narrator Suite.vst3: replacing existing signature
+Architectures in the fat file: AU/Narrator Suite.component/Contents/MacOS/Narrator Suite are: x86_64 arm64 
+Loaded: Tabery Narrator Suite (1.0.0)
+[Default state is transparent]
+  ok:   mono layout accepted
+  ok:   mono: all modules off -> output identical to input (max diff 0)
+  ok:   latency 0 when resonance and limiter are off (0)
+  ok:   stereo layout accepted
+  ok:   stereo: all modules off -> output identical to input (max diff 0)
+  ok:   latency 0 when resonance and limiter are off (0)
+[Reported latency matches the audio]
+  ok:   fs 44100, resolution 0: impulse delayed by 578, reported 578
+  ok:   fs 44100, resolution 1: impulse delayed by 1090, reported 1090
+  ok:   fs 44100, resolution 2: impulse delayed by 2114, reported 2114
+  ok:   fs 48000, resolution 0: impulse delayed by 584, reported 584
+  ok:   fs 48000, resolution 1: impulse delayed by 1096, reported 1096
+  ok:   fs 48000, resolution 2: impulse delayed by 2120, reported 2120
+  ok:   fs 96000, resolution 0: impulse delayed by 1168, reported 1168
+  ok:   fs 96000, resolution 1: impulse delayed by 2192, reported 2192
+  ok:   fs 96000, resolution 2: impulse delayed by 4240, reported 4240
+[Stress: all modules, odd block sizes, sample rates, random automation]
+  ok:   mono @ 44100 Hz: output finite
+  ok:   mono @ 44100 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 48000 Hz: output finite
+  ok:   mono @ 48000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 88200 Hz: output finite
+  ok:   mono @ 88200 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 96000 Hz: output finite
+  ok:   mono @ 96000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 192000 Hz: output finite
+  ok:   mono @ 192000 Hz: limiter ceiling -3 dB respected under automation (max 0.2272)
+  ok:   stereo @ 44100 Hz: output finite
+  ok:   stereo @ 44100 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   stereo @ 48000 Hz: output finite
+  ok:   stereo @ 48000 Hz: limiter ceiling -3 dB respected under automation (max 0.0013)
+  ok:   stereo @ 88200 Hz: output finite
+  ok:   stereo @ 88200 Hz: limiter ceiling -3 dB respected under automation (max 0.1277)
+  ok:   stereo @ 96000 Hz: output finite
+  ok:   stereo @ 96000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   stereo @ 192000 Hz: output finite
+  ok:   stereo @ 192000 Hz: limiter ceiling -3 dB respected under automation (max 0.0248)
+[State save / restore]
+  ok:   state is stable across a save/load cycle (14721 bytes)
+  ok:   second instance restored all parameters (0 mismatches)
+  ok:   parameter count 136
+[Editor]
+  ok:   editor opened and closed 3x while processing
+
+HOST TESTS PASSED (0 failures)
+
+    AU Validation Tool
+    Version: 1.10.0 
+    Copyright 2003-2019, Apple Inc. All Rights Reserved.
+    Specify -h (-help) for command options
+
+--------------------------------------------------
+VALIDATING AUDIO UNIT: 'aufx' - 'NrSt' - 'Tbry'
+--------------------------------------------------
+Manufacturer String: Tabery
+AudioUnit Name: Narrator Suite
+Component Version: 1.0.0 (0x10000)
+
+* * PASS
+--------------------------------------------------
+TESTING OPEN TIMES:
+COLD:
+Time to open AudioUnit:         31.927 ms
+WARM:
+Time to open AudioUnit:         7.534  ms
+This AudioUnit is a version 2 implementation.
+FIRST TIME:
+Time for initialization:        0.205 ms
+
+* * PASS
+--------------------------------------------------
+VERIFYING DEFAULT SCOPE FORMATS:
+Input Scope Bus Configuration:
+ Default Bus Count:1
+    Bus Name: Input
+    Default Format: AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+    Has Channel Layouts: 0x640001 0x650002 0x660002 0x670002 0x6A0002 
+    Default Layout:
+	Tag=0x650002, Num Chan Descs=0
+
+Output Scope Bus Configuration:
+ Default Bus Count:1
+    Bus Name: Output
+    Default Format: AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+    Has Channel Layouts: 0x640001 0x650002 0x660002 0x670002 0x6A0002 
+    Default Layout:
+	Tag=0x650002, Num Chan Descs=0
+
+* * PASS
+--------------------------------------------------
+VERIFYING REQUIRED PROPERTIES:
+
+* * PASS
+--------------------------------------------------
+VERIFYING RECOMMENDED PROPERTIES:
+  VERIFYING PROPERTY: Latency
+    PASS
+  VERIFYING PROPERTY: Tail Time
+    PASS
+  VERIFYING PROPERTY: Bypass Effect
+    PASS
+
+* * PASS
+--------------------------------------------------
+VERIFYING OPTIONAL PROPERTIES:
+
+* * PASS
+--------------------------------------------------
+VERIFYING SPECIAL PROPERTIES:
+
+VERIFYING CUSTOM UI
+Cocoa Views Available: 1
+  JUCE_AUCocoaViewClass_ad21ec6364fa8b2f
+    PASS
+
+HAS FACTORY PRESETS
+    ID:   0    Name: Untitled
+
+VERIFYING CLASS INFO
+    PASS
+
+TESTING HOST CALLBACKS
+    PASS
+
+* * PASS
+--------------------------------------------------
+PUBLISHED PARAMETER INFO:
+
+# # # 135 Global Scope Parameters:
+Parameter ID:962376260
+Name: Vstupní zisk
+Parameter Type: Generic
+Values: Minimum = -24.0 dB, Default = +0.0 dB, Maximum = +24.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1040127981
+Name: Výstupní zisk
+Parameter Type: Generic
+Values: Minimum = -24.0 dB, Default = +0.0 dB, Maximum = +24.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1825261951
+Name: Mono jako dual-mono
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 1
+# Full Clump Name: Pauzy (expander)
+# Short (4 Chars limit) Clump Name: Pauzy (expander)
+Parameter ID:101542
+Name: Pauzy zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3134650
+Name: Pauzy náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 2.0 ms, Maximum = 50 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3150514
+Name: Pauzy doběh
+Parameter Type: Generic
+Values: Minimum = 10 ms, Default = 250 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3152535
+Name: Pauzy práh
+Parameter Type: Generic
+Values: Minimum = -90.0 dB, Default = -50.0 dB, Maximum = -20.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:97377734
+Name: Pauzy držení
+Parameter Type: Generic
+Values: Minimum = 0.0 ms, Default = 120 ms, Maximum = 1.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:880046358
+Name: Pauzy útlum
+Parameter Type: Generic
+Values: Minimum = -60.0 dB, Default = -10.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:880052196
+Name: Pauzy poměr
+Parameter Type: Generic
+Values: Minimum = 1.0:1, Default = 2.0:1, Maximum = 10:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 2
+# Full Clump Name: EQ
+# Short (4 Chars limit) Clump Name: EQ
+Parameter ID:3120043
+Name: EQ zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 3
+# Full Clump Name: EQ | Pásmo 1
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 1
+Parameter ID:3119084
+Name: EQ 1 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96691652
+Name: EQ 1 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:578619677
+Name: EQ 1 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 80 Hz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:578633252
+Name: EQ 1 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:579043807
+Name: EQ 1 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Low Cut, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:767925048
+Name: EQ 1 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:767930886
+Name: EQ 1 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:769177510
+Name: EQ 1 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+Parameter ID:849944412
+Name: EQ 1 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849947444
+Name: EQ 1 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849960276
+Name: EQ 1 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849962297
+Name: EQ 1 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 4
+# Full Clump Name: EQ | Pásmo 2
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 2
+Parameter ID:3119115
+Name: EQ 2 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96692613
+Name: EQ 2 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:579543198
+Name: EQ 2 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 180 Hz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:579556773
+Name: EQ 2 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:579967328
+Name: EQ 2 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:796554199
+Name: EQ 2 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:796560037
+Name: EQ 2 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:797806661
+Name: EQ 2 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+Parameter ID:849974203
+Name: EQ 2 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849977235
+Name: EQ 2 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849990067
+Name: EQ 2 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:849992088
+Name: EQ 2 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 5
+# Full Clump Name: EQ | Pásmo 3
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 3
+Parameter ID:3119146
+Name: EQ 3 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96693574
+Name: EQ 3 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:580466719
+Name: EQ 3 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 350 Hz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:580480294
+Name: EQ 3 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:580890849
+Name: EQ 3 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:825183350
+Name: EQ 3 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:825189188
+Name: EQ 3 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:826435812
+Name: EQ 3 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+Parameter ID:850003994
+Name: EQ 3 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850007026
+Name: EQ 3 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850019858
+Name: EQ 3 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850021879
+Name: EQ 3 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 6
+# Full Clump Name: EQ | Pásmo 4
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 4
+Parameter ID:3119177
+Name: EQ 4 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96694535
+Name: EQ 4 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:581390240
+Name: EQ 4 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 800 Hz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:581403815
+Name: EQ 4 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:581814370
+Name: EQ 4 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:850033785
+Name: EQ 4 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850036817
+Name: EQ 4 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850049649
+Name: EQ 4 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850051670
+Name: EQ 4 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:853812501
+Name: EQ 4 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:853818339
+Name: EQ 4 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:855064963
+Name: EQ 4 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+
+# # Parameters for clump: 7
+# Full Clump Name: EQ | Pásmo 5
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 5
+Parameter ID:3119208
+Name: EQ 5 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96695496
+Name: EQ 5 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:582313761
+Name: EQ 5 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 2.00 kHz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:582327336
+Name: EQ 5 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:582737891
+Name: EQ 5 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:850063576
+Name: EQ 5 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850066608
+Name: EQ 5 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850079440
+Name: EQ 5 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850081461
+Name: EQ 5 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:882441652
+Name: EQ 5 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:882447490
+Name: EQ 5 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:883694114
+Name: EQ 5 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+
+# # Parameters for clump: 8
+# Full Clump Name: EQ | Pásmo 6
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 6
+Parameter ID:3119239
+Name: EQ 6 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96696457
+Name: EQ 6 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:583237282
+Name: EQ 6 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 3.50 kHz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:583250857
+Name: EQ 6 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:583661412
+Name: EQ 6 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:850093367
+Name: EQ 6 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850096399
+Name: EQ 6 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850109231
+Name: EQ 6 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850111252
+Name: EQ 6 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:911070803
+Name: EQ 6 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:911076641
+Name: EQ 6 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:912323265
+Name: EQ 6 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+
+# # Parameters for clump: 9
+# Full Clump Name: EQ | Pásmo 7
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 7
+Parameter ID:3119270
+Name: EQ 7 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96697418
+Name: EQ 7 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:584160803
+Name: EQ 7 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 7.00 kHz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:584174378
+Name: EQ 7 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:584584933
+Name: EQ 7 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = Bell, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:850123158
+Name: EQ 7 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850126190
+Name: EQ 7 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850139022
+Name: EQ 7 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850141043
+Name: EQ 7 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:939699954
+Name: EQ 7 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:939705792
+Name: EQ 7 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:940952416
+Name: EQ 7 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+
+# # Parameters for clump: 10
+# Full Clump Name: EQ | Pásmo 8
+# Short (4 Chars limit) Clump Name: EQ | Pásmo 8
+Parameter ID:3119301
+Name: EQ 8 Q
+Parameter Type: Generic
+Values: Minimum = 0.10, Default = 0.71, Maximum = 30.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:96698379
+Name: EQ 8 zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:585084324
+Name: EQ 8 frekvence
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 12.0 kHz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:585097899
+Name: EQ 8 zisk
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -0.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:585508454
+Name: EQ 8 typ
+Parameter Type: Indexed
+Values: Minimum = Bell, Default = High Shelf, Maximum = Notch
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: Bell
+Value: 1,  String: Low Shelf
+Value: 2,  String: High Shelf
+Value: 3,  String: Low Cut
+Value: 4,  String: High Cut
+Value: 5,  String: Notch
+  -parameter PASS
+
+Parameter ID:850152949
+Name: EQ 8 náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 5.0 ms, Maximum = 200 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850155981
+Name: EQ 8 dynamika
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850168813
+Name: EQ 8 doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:850170834
+Name: EQ 8 práh
+Parameter Type: Generic
+Values: Minimum = -80.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:968329105
+Name: EQ 8 rozsah dynamiky
+Parameter Type: Generic
+Values: Minimum = -30.0 dB, Default = -6.0 dB, Maximum = +30.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:968334943
+Name: EQ 8 poměr
+Parameter Type: Generic
+Values: Minimum = 1.1:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:969581567
+Name: EQ 8 strmost
+Parameter Type: Indexed
+Values: Minimum = 6 dB/okt, Default = 24 dB/okt, Maximum = 48 dB/okt
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 6
+Value: 0,  String: 6 dB/okt
+Value: 1,  String: 12 dB/okt
+Value: 2,  String: 18 dB/okt
+Value: 3,  String: 24 dB/okt
+Value: 4,  String: 36 dB/okt
+Value: 5,  String: 48 dB/okt
+  -parameter PASS
+
+
+# # Parameters for clump: 11
+# Full Clump Name: Rezonance
+# Short (4 Chars limit) Clump Name: Rezonance
+Parameter ID:112113
+Name: Rezonance zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3462351
+Name: Rezonance náběh
+Parameter Type: Generic
+Values: Minimum = 0.5 ms, Default = 5.0 ms, Maximum = 100 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3472770
+Name: Rezonance od
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 400 Hz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3473546
+Name: Rezonance mix
+Parameter Type: Generic
+Values: Minimum = 0 %, Default = 100 %, Maximum = 100 %
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3478215
+Name: Rezonance doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 60 ms, Maximum = 1.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:107530548
+Name: Rezonance do
+Parameter Type: Generic
+Values: Minimum = 20 Hz, Default = 12.0 kHz, Maximum = 20.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:107854633
+Name: Rezonance citlivost
+Parameter Type: Generic
+Values: Minimum = 0.0, Default = 5.0, Maximum = 10.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1182155366
+Name: Rezonance poslech rozdílu
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1182159217
+Name: Rezonance hloubka
+Parameter Type: Generic
+Values: Minimum = 0.0 dB, Default = 6.0 dB, Maximum = 20.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1196086936
+Name: Rezonance ostrost
+Parameter Type: Generic
+Values: Minimum = 0.0, Default = 5.0, Maximum = 10.0
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1280267309
+Name: Rezonance rozlišení
+Parameter Type: Indexed
+Values: Minimum = Nízká latence, Default = Standard, Maximum = Vysoké rozlišení
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 3
+Value: 0,  String: Nízká latence
+Value: 1,  String: Standard
+Value: 2,  String: Vysoké rozlišení
+  -parameter PASS
+
+
+# # Parameters for clump: 12
+# Full Clump Name: Komprese
+# Short (4 Chars limit) Clump Name: Komprese
+Parameter ID:97698
+Name: Komprese zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3015486
+Name: Komprese náběh
+Parameter Type: Generic
+Values: Minimum = 0.1 ms, Default = 10.0 ms, Maximum = 100 ms
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3026681
+Name: Komprese mix
+Parameter Type: Generic
+Values: Minimum = 0 %, Default = 100 %, Maximum = 100 %
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3031350
+Name: Komprese doběh
+Parameter Type: Generic
+Values: Minimum = 10 ms, Default = 120 ms, Maximum = 2.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3033371
+Name: Komprese práh
+Parameter Type: Generic
+Values: Minimum = -60.0 dB, Default = -20.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:93771846
+Name: Komprese koleno
+Parameter Type: Generic
+Values: Minimum = 0.0 dB, Default = 6.0 dB, Maximum = 18.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:765535592
+Name: Komprese poměr
+Parameter Type: Generic
+Values: Minimum = 1.0:1, Default = 3.0:1, Maximum = 20:1
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2113349452
+Name: Komprese dorovnání
+Parameter Type: Generic
+Values: Minimum = -12.0 dB, Default = +0.0 dB, Maximum = +24.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 13
+# Full Clump Name: De-esser
+# Short (4 Chars limit) Clump Name: De-esser
+Parameter ID:98659
+Name: De-esser zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3063162
+Name: De-esser práh
+Parameter Type: Generic
+Values: Minimum = -60.0 dB, Default = -30.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:94550268
+Name: De-esser frekvence
+Parameter Type: Generic
+Values: Minimum = 2.00 kHz, Default = 6.00 kHz, Maximum = 14.0 kHz
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+WARNING: retrievedValue = 0.564575 (was 0.564575), Parameter did not retain default value when set
+  -parameter PASS
+
+Parameter ID:94755879
+Name: De-esser režim
+Parameter Type: Indexed
+Values: Minimum = Jen výšky, Default = Jen výšky, Maximum = Celé pásmo
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 2
+Value: 0,  String: Jen výšky
+Value: 1,  String: Celé pásmo
+  -parameter PASS
+
+Parameter ID:794158905
+Name: De-esser max. útlum
+Parameter Type: Generic
+Values: Minimum = 0.0 dB, Default = 8.0 dB, Maximum = 24.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:832380747
+Name: De-esser poslech
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+
+# # Parameters for clump: 14
+# Full Clump Name: Limiter
+# Short (4 Chars limit) Clump Name: Limiter
+Parameter ID:106347
+Name: Limiter zapnuto
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3299469
+Name: Limiter doběh
+Parameter Type: Generic
+Values: Minimum = 5.0 ms, Default = 80 ms, Maximum = 1.00 s
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:101836689
+Name: Limiter strop
+Parameter Type: Generic
+Values: Minimum = -12.0 dB, Default = -3.0 dB, Maximum = 0.0 dB
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Testing that parameters retain value across reset and initialization
+  PASS
+
+* * PASS
+--------------------------------------------------
+FORMAT TESTS:
+
+Reported Channel Capabilities (explicit):
+      [1, 1]  [2, 2]  
+
+Input/Output Channel Handling:
+1-1   1-2   1-4   1-5   1-6   1-7   1-8   2-2   2-4   2-5   2-6   2-7   2-8   4-4   4-5   5-5   6-6   7-7   8-8
+X                                         X                                                                       
+
+# # AudioChannelLayouts (5), Input Scope:
+ChannelLayout is Writable: T
+The Unit publishes the following Channel Layouts:
+  0x640001, 0x650002, 0x660002, 0x670002, 0x6A0002, 
+
+Is Audio Channel Layout Available:
+Mono    Stereo  Binau.  AU_4    Ambi.   AU_5    AU_5_0  AU_6    AU_6_0  AU_7_0  AU_7_0F AU_8    AU_5_1  AU_6_1  AU_7_1  AU_7_1F 
+X       X       X                                                                                                               
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x640001, Success - did not reset format with mis-matched layout
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x650002, Successsful
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x6A0002, Successsful
+
+# # AudioChannelLayouts (5), Output Scope:
+ChannelLayout is Writable: T
+The Unit publishes the following Channel Layouts:
+  0x640001, 0x650002, 0x660002, 0x670002, 0x6A0002, 
+
+Is Audio Channel Layout Available:
+Mono    Stereo  Binau.  AU_4    Ambi.   AU_5    AU_5_0  AU_6    AU_6_0  AU_7_0  AU_7_0F AU_8    AU_5_1  AU_6_1  AU_7_1  AU_7_1F 
+X       X       X                                                                                                               
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x640001, Success - did not reset format with mis-matched layout
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x650002, Successsful
+
+Current Format:AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Current Format Tag = 0x650002, New Format Tag = 0x6A0002, Successsful
+
+* * PASS
+--------------------------------------------------
+RENDER TESTS:
+
+Input Format: AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Output Format: AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+Render Test at 512 frames
+Slicing Render Test at 64 frames
+  PASS
+
+
+Render Test at 64 frames, sample rate: 22050 Hz
+Render Test at 137 frames, sample rate: 96000 Hz
+Render Test at 4096 frames, sample rate: 48000 Hz
+Render Test at 4096 frames, sample rate: 192000 Hz
+Render Test at 4096 frames, sample rate: 11025 Hz
+Render Test at 512 frames, sample rate: 44100 Hz
+  PASS
+
+1 Channel Test:
+Render Test at 512 frames
+  PASS
+
+Checking connection semantics:
+Connection format:
+AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+  PASS
+
+Bad Max Frames - Render should fail
+  PASS
+
+Checking parameter setting
+Using AudioUnitSetParameter
+Using AudioUnitScheduleParameter
+  PASS
+
+Checking ramped parameter scheduling
+  PASS
+
+Test MIDI
+  PASS
+
+* * PASS
+--------------------------------------------------
+AU VALIDATION SUCCEEDED.
+--------------------------------------------------
