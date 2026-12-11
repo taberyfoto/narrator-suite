@@ -1,0 +1,303 @@
+-- Building for: Visual Studio 18 2026
+-- The C compiler identification is MSVC 19.52.37029.0
+-- The CXX compiler identification is MSVC 19.52.37029.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring juceaide
+-- Building juceaide
+-- Exporting juceaide
+-- Testing juceaide
+-- Finished setting up juceaide
+-- Configuring done (137.7s)
+-- Generating done (0.2s)
+-- Build files have been written to: D:/a/narrator-suite/narrator-suite/build
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  Building VST3 manifest helper for NarratorSuite
+  NarratorSuite_rc_lib.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_rc_lib.dir\Release\NarratorSuite_rc_lib.lib
+  -- The CXX compiler identification is MSVC 19.52.37029.0
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- Configuring done (1.9s)
+  -- Generating done (0.0s)
+  -- Build files have been written to: D:/a/narrator-suite/narrator-suite/build/vst3_helpers/NarratorSuite
+  MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+  
+    1>Checking Build System
+    Building Custom Rule D:/a/narrator-suite/narrator-suite/build/_deps/juce-src/extras/Build/CMake/juce_vst3_helper/CMakeLists.txt
+    juce_VST3ManifestHelper.cpp
+    vst3_helper.vcxproj -> D:\a\narrator-suite\narrator-suite\build\vst3_helpers\NarratorSuite\vst3_helper.exe
+    Building Custom Rule D:/a/narrator-suite/narrator-suite/build/_deps/juce-src/extras/Build/CMake/juce_vst3_helper/CMakeLists.txt
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  Parameters.cpp
+  Presets.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244: 'initializing': conversion from '_Ty' to '_Ty2', possible loss of data [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         with [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         [ [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:             _Ty=int [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         ] [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         and [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         [ [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:             _Ty2=float [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         ] [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+  (compiling source file '../Source/Presets.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54):
+      the template instantiation context (the oldest one first) is
+          D:\a\narrator-suite\narrator-suite\Source\Presets.cpp(15,13):
+          see reference to function template instantiation or specialization 'std::pair<juce::String,float>::pair<const juce::String&,int,0>(_Other1,_Other2 &&) noexcept' being compiled
+          with
+          [
+              _Other1=const juce::String &,
+              _Other2=int
+          ]
+              D:\a\narrator-suite\narrator-suite\Source\Presets.cpp(14,21):
+              see the first reference to 'std::pair<juce::String,float>::pair' in 'ns::factoryPresets::<lambda_1>::operator ()'
+  
+  EQGraph.cpp
+  juce_audio_processors.cpp
+  juce_gui_extra.cpp
+  juce_gui_basics.cpp
+D:\a\narrator-suite\narrator-suite\build\_deps\juce-src\modules\juce_gui_basics\juce_gui_basics.cpp(61): warning : This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+  juce_gui_basics_2.cpp
+  juce_gui_basics_3.cpp
+  juce_gui_basics_4.cpp
+  juce_gui_basics_5.cpp
+  juce_graphics.cpp
+  juce_graphics_Harfbuzz.cpp
+  juce_events.cpp
+  juce_core.cpp
+  juce_core_CompilationTime.cpp
+  juce_data_structures.cpp
+  juce_audio_processors_headless.cpp
+  juce_audio_processors_headless_ara.cpp
+  juce_audio_processors_headless_lv2_libs.cpp
+  juce_audio_basics.cpp
+  juce_audio_utils.cpp
+  juce_audio_formats.cpp
+  juce_audio_devices.cpp
+  juce_graphics_Sheenbidi.c
+  juce_graphics_libjpg_1.c
+  juce_graphics_libjpg_2.c
+  juce_graphics_libjpg_3.c
+  juce_graphics_libpng.c
+  juce_graphics_libwebp_dec.c
+  juce_graphics_libwebp_dsp_dec.c
+  juce_graphics_libwebp_dsp_dec_avx2.c
+  juce_graphics_libwebp_dsp_dec_sse41.c
+  juce_graphics_libwebp_dsp_enc.c
+  juce_graphics_libwebp_dsp_enc_avx2.c
+  juce_graphics_libwebp_dsp_enc_sse41.c
+  juce_graphics_libwebp_enc.c
+  juce_graphics_libwebp_sharpyuv.c
+  juce_graphics_libwebp_utils.c
+  juce_graphics_lunasvg.c
+  juce_core_zlib.c
+  juce_audio_formats_flac_1.c
+  juce_audio_formats_flac_2.c
+  juce_audio_formats_ogg.c
+  juce_audio_formats_opus.c
+  juce_audio_formats_opusfile.c
+  juce_audio_formats_vorbis.c
+  NarratorSuite.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_artefacts\Release\Narrator Suite_SharedCode.lib
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  juce_audio_plugin_client_AAX.cpp
+  juce_audio_plugin_client_AAX_utils.cpp
+  juce_audio_plugin_client_ARA.cpp
+  juce_audio_plugin_client_LV2.cpp
+  juce_audio_plugin_client_Standalone.cpp
+  juce_audio_plugin_client_Unity.cpp
+  juce_audio_plugin_client_VST2.cpp
+  juce_audio_plugin_client_VST3.cpp
+     Creating library D:/a/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.lib and object D:/a/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.exp
+  Generating code
+  Finished generating code
+  NarratorSuite_VST3.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_artefacts\Release\VST3\Narrator Suite.vst3\Contents\x86_64-win\Narrator Suite.vst3
+  removing moduleinfo.json
+  creating D:/a/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3/Contents/Resources/moduleinfo.json
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  dsp_tests.cpp
+  dsp_tests.vcxproj -> D:\a\narrator-suite\narrator-suite\build\Release\dsp_tests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  host_test_rc_lib.vcxproj -> D:\a\narrator-suite\narrator-suite\build\host_test_rc_lib.dir\Release\host_test_rc_lib.lib
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  host_test.cpp
+  juce_audio_utils.cpp
+  juce_audio_processors.cpp
+  juce_gui_extra.cpp
+  juce_gui_basics.cpp
+  juce_gui_basics_2.cpp
+  juce_gui_basics_3.cpp
+  juce_gui_basics_4.cpp
+  juce_gui_basics_5.cpp
+  juce_graphics.cpp
+  juce_graphics_Harfbuzz.cpp
+  juce_events.cpp
+  juce_core.cpp
+  juce_core_CompilationTime.cpp
+  juce_data_structures.cpp
+  juce_audio_processors_headless.cpp
+  juce_audio_processors_headless_ara.cpp
+  juce_audio_processors_headless_lv2_libs.cpp
+  juce_audio_basics.cpp
+  juce_audio_formats.cpp
+  juce_audio_devices.cpp
+  juce_graphics_Sheenbidi.c
+  juce_graphics_libjpg_1.c
+  juce_graphics_libjpg_2.c
+  juce_graphics_libjpg_3.c
+  juce_graphics_libpng.c
+  juce_graphics_libwebp_dec.c
+  juce_graphics_libwebp_dsp_dec.c
+  juce_graphics_libwebp_dsp_dec_avx2.c
+  juce_graphics_libwebp_dsp_dec_sse41.c
+  juce_graphics_libwebp_dsp_enc.c
+  juce_graphics_libwebp_dsp_enc_avx2.c
+  juce_graphics_libwebp_dsp_enc_sse41.c
+  juce_graphics_libwebp_enc.c
+  juce_graphics_libwebp_sharpyuv.c
+  juce_graphics_libwebp_utils.c
+  juce_graphics_lunasvg.c
+  juce_core_zlib.c
+  juce_audio_formats_flac_1.c
+  juce_audio_formats_flac_2.c
+  juce_audio_formats_ogg.c
+  juce_audio_formats_opus.c
+  juce_audio_formats_opusfile.c
+  juce_audio_formats_vorbis.c
+  host_test.vcxproj -> D:\a\narrator-suite\narrator-suite\build\host_test_artefacts\Release\host_test.exe
+[EQ @ 44100 Hz]
+  ok:   processed response matches drawn curve (max err 0.0003 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ @ 48000 Hz]
+  ok:   processed response matches drawn curve (max err 0.0003 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ @ 96000 Hz]
+  ok:   processed response matches drawn curve (max err 0.0005 dB at 30 Hz)
+  ok:   bell gain at centre = 6.000 dB
+  ok:   24 dB/oct low cut -3 dB at fc: -3.010 dB
+  ok:   24 dB/oct low cut one octave below: -24.10 dB
+  ok:   high shelf plateau: -4.00 dB
+[EQ dynamic band]
+  ok:   loud 3 kHz tone reduced by full range: -9.00 dB
+  ok:   reported dynamic gain -9.00 dB
+  ok:   quiet tone unchanged: -0.000 dB change
+[Resonance suppressor]
+  ok:   fs 44100 q0: depth 0 is transparent, latency 512 (max err 2.7e-07)
+  ok:   fs 44100 q1: depth 0 is transparent, latency 1024 (max err 2.8e-07)
+  ok:   fs 44100 q2: depth 0 is transparent, latency 2048 (max err 3.6e-07)
+  ok:   fs 48000 q0: depth 0 is transparent, latency 512 (max err 2.7e-07)
+  ok:   fs 48000 q1: depth 0 is transparent, latency 1024 (max err 2.8e-07)
+  ok:   fs 48000 q2: depth 0 is transparent, latency 2048 (max err 3.6e-07)
+  ok:   fs 96000 q0: depth 0 is transparent, latency 1024 (max err 2.8e-07)
+  ok:   fs 96000 q1: depth 0 is transparent, latency 2048 (max err 3.6e-07)
+  ok:   fs 96000 q2: depth 0 is transparent, latency 4096 (max err 2.4e-07)
+  ok:   3 kHz resonance attenuated by 12.0 dB (depth 12)
+  ok:   max reduction respects depth (12.00 dB)
+  ok:   coloured noise without resonances: level change -0.17 dB
+  ok:   voice-like harmonics f0=110 Hz: max harmonic reduction 0.60 dB (at 330 Hz)
+  ok:   voice-like harmonics f0=220 Hz: max harmonic reduction 0.03 dB (at 440 Hz)
+  ok:   steep EQ edges (sensitivity 7, range 100 Hz-16 kHz): max reduction 2.00 dB (at 345 Hz)
+  ok:   voice with +9 dB resonance: reduced by 5.01 dB at the resonance
+  ok:   voice with resonance: rest of the spectrum changed by at most 0.00 dB
+[Limiter]
+  ok:   fs 44100: max output 0.70795 <= ceiling 0.70795
+  ok:   fs 48000: max output 0.70795 <= ceiling 0.70795
+  ok:   fs 96000: max output 0.70795 <= ceiling 0.70795
+  ok:   impulse below ceiling passes unchanged with latency 72 (found at 72)
+[Compressor / Expander / De-esser]
+  ok:   compressor: -10 dB sine, thr -20, 4:1 -> -17.56 dB (expected -17.5)
+  ok:   expander: -60 dB tone, thr -50, 2:1 -> -69.71 dB (expected about -70)
+  ok:   expander: loud tone passes unchanged (-20.000 dB)
+  ok:   de-esser: loud 9 kHz sibilance reduced to -16.30 dB (range 8)
+  ok:   de-esser: 500 Hz voice untouched (-10.000 dB)
+[Loudness meter]
+  ok:   fs 44100: EBU 1 kHz stereo -23 dBFS -> I = -22.99 LUFS
+  ok:   fs 44100: short term -22.99 LUFS
+  ok:   fs 48000: EBU 1 kHz stereo -23 dBFS -> I = -22.99 LUFS
+  ok:   fs 48000: short term -22.99 LUFS
+  ok:   fs 96000: EBU 1 kHz stereo -23 dBFS -> I = -23.01 LUFS
+  ok:   fs 96000: short term -23.01 LUFS
+  ok:   gating test (-36/-23/-36): I = -23.01 LUFS
+  ok:   noise floor -65.08 dB (expected about -65, digital silence ignored)
+  ok:   total RMS -23.01 dB (expected about -23)
+[Performance]
+  full chain, stereo, 8 bands (4 dynamic, 48 dB/oct cut), resonance HQ: 6.5% of one core (realtime factor 15x)
+
+ALL TESTS PASSED (0 failures)
+Loaded: Tabery Narrator Suite (1.0.0)
+[Default state is transparent]
+  ok:   mono layout accepted
+  ok:   mono: all modules off -> output identical to input (max diff 0)
+  ok:   latency 0 when resonance and limiter are off (0)
+  ok:   stereo layout accepted
+  ok:   stereo: all modules off -> output identical to input (max diff 0)
+  ok:   latency 0 when resonance and limiter are off (0)
+[Reported latency matches the audio]
+  ok:   fs 44100, resolution 0: impulse delayed by 578, reported 578
+  ok:   fs 44100, resolution 1: impulse delayed by 1090, reported 1090
+  ok:   fs 44100, resolution 2: impulse delayed by 2114, reported 2114
+  ok:   fs 48000, resolution 0: impulse delayed by 584, reported 584
+  ok:   fs 48000, resolution 1: impulse delayed by 1096, reported 1096
+  ok:   fs 48000, resolution 2: impulse delayed by 2120, reported 2120
+  ok:   fs 96000, resolution 0: impulse delayed by 1168, reported 1168
+  ok:   fs 96000, resolution 1: impulse delayed by 2192, reported 2192
+  ok:   fs 96000, resolution 2: impulse delayed by 4240, reported 4240
+[Stress: all modules, odd block sizes, sample rates, random automation]
+  ok:   mono @ 44100 Hz: output finite
+  ok:   mono @ 44100 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 48000 Hz: output finite
+  ok:   mono @ 48000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 88200 Hz: output finite
+  ok:   mono @ 88200 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 96000 Hz: output finite
+  ok:   mono @ 96000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   mono @ 192000 Hz: output finite
+  ok:   mono @ 192000 Hz: limiter ceiling -3 dB respected under automation (max 0.2272)
+  ok:   stereo @ 44100 Hz: output finite
+  ok:   stereo @ 44100 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   stereo @ 48000 Hz: output finite
+  ok:   stereo @ 48000 Hz: limiter ceiling -3 dB respected under automation (max 0.0013)
+  ok:   stereo @ 88200 Hz: output finite
+  ok:   stereo @ 88200 Hz: limiter ceiling -3 dB respected under automation (max 0.1276)
+  ok:   stereo @ 96000 Hz: output finite
+  ok:   stereo @ 96000 Hz: limiter ceiling -3 dB respected under automation (max 0.7079)
+  ok:   stereo @ 192000 Hz: output finite
+  ok:   stereo @ 192000 Hz: limiter ceiling -3 dB respected under automation (max 0.0248)
+[State save / restore]
+  ok:   state is stable across a save/load cycle (14238 bytes)
+  info: state bytes differ after restore (14238 vs 14238 bytes)
+  ok:   second instance restored all parameters (0 mismatches)
+  ok:   parameter count 136
+[Editor]
+  ok:   editor opened and closed 3x while processing
+
+HOST TESTS PASSED (0 failures)
