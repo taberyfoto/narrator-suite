@@ -259,23 +259,28 @@ void EQGraph::paint (juce::Graphics& g)
     // ---- resonance suppressor reduction
     if (apvts.getRawParameterValue (pid::rOn)->load() > 0.5f)
     {
-        juce::Path rp;
+        juce::Path line;
         const float scale = r.getHeight() * 0.35f / 20.0f;
-        rp.startNewSubPath (r.getX(), r.getY());
         float maxRed = 0.0f;
         for (int i = 0; i < ResonanceSuppressor::displayPoints; ++i)
         {
             const double f = ResonanceSuppressor::displayFrequency (i);
             const float red = proc.res.getDisplayReduction (i);
             maxRed = std::max (maxRed, red);
-            rp.lineTo (xForFreq (f), r.getY() + red * scale);
+            const float x = xForFreq (f), y = r.getY() + red * scale;
+            if (i == 0) line.startNewSubPath (x, y); else line.lineTo (x, y);
         }
-        rp.lineTo (r.getRight(), r.getY());
-        rp.closeSubPath();
+        juce::Path fill (line);
+        fill.lineTo (r.getRight(), r.getY());
+        fill.lineTo (r.getX(), r.getY());
+        fill.closeSubPath();
         g.setColour (theme::resonance.withAlpha (0.30f));
-        g.fillPath (rp);
-        g.setColour (theme::resonance.withAlpha (0.85f));
-        g.strokePath (rp, juce::PathStrokeType (1.2f));
+        g.fillPath (fill);
+        if (maxRed > 0.05f)
+        {
+            g.setColour (theme::resonance.withAlpha (0.85f));
+            g.strokePath (line, juce::PathStrokeType (1.2f));
+        }
         g.setFont (theme::font (11.5f));
         g.drawText (U ("Rezonance: −") + juce::String (maxRed, 1) + " dB", r.reduced (8.0f, 4.0f).removeFromTop (16.0f), juce::Justification::topRight);
 

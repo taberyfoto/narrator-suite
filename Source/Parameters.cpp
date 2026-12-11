@@ -52,6 +52,7 @@ float parseNum (const juce::String& t)
 
 auto attrFreq()  { return juce::AudioParameterFloatAttributes().withStringFromValueFunction ([] (float v, int) { return fmtFreq (v); }).withValueFromStringFunction (parseFreq); }
 auto attrDb (int dec = 1) { return juce::AudioParameterFloatAttributes().withStringFromValueFunction ([dec] (float v, int) { return fmtDb (v, dec); }).withValueFromStringFunction (parseNum); }
+auto attrDbAmount() { return juce::AudioParameterFloatAttributes().withStringFromValueFunction ([] (float v, int) { return juce::String (v, 1) + " dB"; }).withValueFromStringFunction (parseNum); }
 auto attrMs()    { return juce::AudioParameterFloatAttributes().withStringFromValueFunction ([] (float v, int) { return fmtMs (v); })
                                                                 .withValueFromStringFunction ([] (const juce::String& t) { auto v = parseNum (t); return t.containsIgnoreCase ("ms") ? v : (t.trim().endsWithChar ('s') ? v * 1000.0f : v); }); }
 auto attrRatio() { return juce::AudioParameterFloatAttributes().withStringFromValueFunction ([] (float v, int) { return juce::String (v, v < 10.0f ? 1 : 0) + ":1"; }).withValueFromStringFunction (parseNum); }
@@ -145,7 +146,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout()
     {
         auto g = std::make_unique<juce::AudioProcessorParameterGroup> ("res", "Rezonance", " | ");
         g->addChild (std::make_unique<APB> (id (pid::rOn), U ("Rezonance zapnuto"), false));
-        g->addChild (std::make_unique<APF> (id (pid::rDepth), U ("Rezonance hloubka"), juce::NormalisableRange<float> (0.0f, 20.0f, 0.1f), 6.0f, attrDb()));
+        g->addChild (std::make_unique<APF> (id (pid::rDepth), U ("Rezonance hloubka"), juce::NormalisableRange<float> (0.0f, 20.0f, 0.1f), 6.0f, attrDbAmount()));
         g->addChild (std::make_unique<APF> (id (pid::rSens), U ("Rezonance citlivost"), juce::NormalisableRange<float> (0.0f, 10.0f, 0.01f), 5.0f, attrPlain (1)));
         g->addChild (std::make_unique<APF> (id (pid::rSharp), U ("Rezonance ostrost"), juce::NormalisableRange<float> (0.0f, 10.0f, 0.01f), 5.0f, attrPlain (1)));
         g->addChild (std::make_unique<APF> (id (pid::rAtt), U ("Rezonance náběh"), msRange (0.5f, 100.0f, 10.0f), 5.0f, attrMs()));
@@ -167,7 +168,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout()
         g->addChild (std::make_unique<APF> (id (pid::cRatio), U ("Komprese poměr"), msRange (1.0f, 20.0f, 3.0f), 3.0f, attrRatio()));
         g->addChild (std::make_unique<APF> (id (pid::cAtt), U ("Komprese náběh"), msRange (0.1f, 100.0f, 10.0f), 10.0f, attrMs()));
         g->addChild (std::make_unique<APF> (id (pid::cRel), U ("Komprese doběh"), msRange (10.0f, 2000.0f, 150.0f), 120.0f, attrMs()));
-        g->addChild (std::make_unique<APF> (id (pid::cKnee), U ("Komprese koleno"), juce::NormalisableRange<float> (0.0f, 18.0f, 0.1f), 6.0f, attrDb()));
+        g->addChild (std::make_unique<APF> (id (pid::cKnee), U ("Komprese koleno"), juce::NormalisableRange<float> (0.0f, 18.0f, 0.1f), 6.0f, attrDbAmount()));
         g->addChild (std::make_unique<APF> (id (pid::cMakeup), U ("Komprese dorovnání"), juce::NormalisableRange<float> (-12.0f, 24.0f, 0.1f), 0.0f, attrDb()));
         g->addChild (std::make_unique<APF> (id (pid::cMix), U ("Komprese mix"), juce::NormalisableRange<float> (0.0f, 100.0f, 0.1f), 100.0f, attrPct()));
         layout.add (std::move (g));
@@ -179,7 +180,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout()
         g->addChild (std::make_unique<APB> (id (pid::dOn), U ("De-esser zapnuto"), false));
         g->addChild (std::make_unique<APF> (id (pid::dFreq), U ("De-esser frekvence"), logRange (2000.0f, 14000.0f), 6000.0f, attrFreq()));
         g->addChild (std::make_unique<APF> (id (pid::dThr), U ("De-esser práh"), juce::NormalisableRange<float> (-60.0f, 0.0f, 0.1f), -30.0f, attrDb()));
-        g->addChild (std::make_unique<APF> (id (pid::dRange), U ("De-esser max. útlum"), juce::NormalisableRange<float> (0.0f, 24.0f, 0.1f), 8.0f, attrDb()));
+        g->addChild (std::make_unique<APF> (id (pid::dRange), U ("De-esser max. útlum"), juce::NormalisableRange<float> (0.0f, 24.0f, 0.1f), 8.0f, attrDbAmount()));
         g->addChild (std::make_unique<APC> (id (pid::dMode), U ("De-esser režim"), juce::StringArray { U ("Jen výšky"), U ("Celé pásmo") }, 0));
         g->addChild (std::make_unique<APB> (id (pid::dListen), U ("De-esser poslech"), false));
         layout.add (std::move (g));

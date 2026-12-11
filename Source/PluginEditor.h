@@ -20,6 +20,9 @@ public:
 
     static constexpr int baseW = 1280, baseH = 724;
 
+    /** 0 Pauzy, 1 EQ, 2 Rezonance, 3 Komprese, 4 De-esser, 5 Limiter */
+    void selectModule (int index);
+
 private:
     class Content : public juce::Component
     {
@@ -33,7 +36,6 @@ private:
     void paintContent (juce::Graphics&);
     void layoutContent();
     void timerCallback() override;
-    void selectModule (int index);
     void refreshPresetList();
     void presetChosen();
     void savePreset();

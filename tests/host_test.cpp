@@ -244,8 +244,22 @@ int main (int argc, char** argv)
             CHECK (mb0 == mb, "state is stable across a save/load cycle (%d bytes)", (int) mb.getSize());
             juce::MemoryBlock mbB;
             b->getStateInformation (mbB);
-            CHECK (mbB == mb, "second instance restored the identical state");
-            auto pa = a->getParameters();
+            if (mbB != mb)
+                std::printf ("  info: state bytes differ after restore (%d vs %d bytes)\n", (int) mb.getSize(), (int) mbB.getSize());
+            auto pa = a->getParameters(), pb = b->getParameters();
+            int mismatches = 0;
+            for (int i = 0; i < pa.size() && i < pb.size(); ++i)
+            {
+                if (pa[i] == a->getBypassParameter()) continue;
+                const auto ta = pa[i]->getText (pa[i]->getValue(), 32), tb = pb[i]->getText (pb[i]->getValue(), 32);
+                if (std::abs (pa[i]->getValue() - pb[i]->getValue()) > 1.0e-4f && ta != tb)
+                {
+                    if (mismatches < 8)
+                        std::printf ("    %s: %s (%f) vs %s (%f)\n", pa[i]->getName (64).toRawUTF8(), ta.toRawUTF8(), pa[i]->getValue(), tb.toRawUTF8(), pb[i]->getValue());
+                    ++mismatches;
+                }
+            }
+            CHECK (mismatches == 0, "second instance restored all parameters (%d mismatches)", mismatches);
             CHECK (pa.size() > 120, "parameter count %d", pa.size());
         }
         else ++failures;

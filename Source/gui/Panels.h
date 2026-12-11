@@ -377,7 +377,7 @@ public:
         auto r = contentArea();
         auto grArea = r.removeFromRight (200);
         layoutKnobRow (r, { &ceil, &rel });
-        infoArea = r.withTrimmedLeft (20).withHeight (60);
+        infoArea = r.withTrimmedLeft (86 * 2 + 24).withTrimmedRight (20).withHeight (60).translated (0, 20);
         gr.setBounds (grArea.withSizeKeepingCentre (190, 18).withY (grArea.getY() + 40));
     }
     void paintOverChildren (juce::Graphics& g) override

@@ -100,3 +100,12 @@ if(NS_BUILD_HOST_TEST)
         target_compile_options(host_test PRIVATE /utf-8)
     endif()
 endif()
+
+option(NS_BUILD_SCREENSHOT "Build the editor screenshot tool (development only)" OFF)
+if(NS_BUILD_SCREENSHOT)
+    juce_add_console_app(screenshot PRODUCT_NAME "screenshot")
+    target_sources(screenshot PRIVATE tests/screenshot.cpp
+        Source/PluginProcessor.cpp Source/PluginEditor.cpp Source/Parameters.cpp Source/Presets.cpp Source/gui/EQGraph.cpp)
+    target_compile_definitions(screenshot PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_MODAL_LOOPS_PERMITTED=1)
+    target_link_libraries(screenshot PRIVATE juce::juce_audio_utils PUBLIC juce::juce_recommended_config_flags)
+endif()
