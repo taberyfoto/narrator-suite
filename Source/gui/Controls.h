@@ -58,7 +58,7 @@ private:
 class Toggle : public juce::ToggleButton
 {
 public:
-    explicit Toggle (const juce::String& text, juce::Colour c = theme::accent) : juce::ToggleButton (text)
+    explicit Toggle (const juce::String& buttonText, juce::Colour c = theme::accent) : juce::ToggleButton (buttonText)
     {
         setColour (juce::ToggleButton::tickColourId, c);
     }

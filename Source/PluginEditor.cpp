@@ -80,12 +80,13 @@ NarratorSuiteEditor::NarratorSuiteEditor (NarratorSuiteProcessor& p)
 
     refreshPresetList();
 
+    const int savedWidth = proc.editorWidth;   // read before the resize limits trigger resized()
     setResizable (true, true);
     setResizeLimits (baseW * 6 / 10, baseH * 6 / 10, baseW * 2, baseH * 2);
     if (auto* c = getConstrainer())
         c->setFixedAspectRatio ((double) baseW / (double) baseH);
 
-    const int w = proc.editorWidth > 0 ? proc.editorWidth : baseW;
+    const int w = savedWidth >= baseW * 6 / 10 ? juce::jmin (savedWidth, baseW * 2) : baseW;
     setSize (w, juce::roundToInt (w * (double) baseH / baseW));
     selectModule (1);
     startTimerHz (30);

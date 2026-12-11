@@ -1,0 +1,144 @@
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  macos:
+    name: macOS (Apple Silicon + Intel)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: |
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Build
+        run: |
+          cmake --build build --config Release --target NarratorSuite_AU NarratorSuite_VST3 dsp_tests host_test -j4 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: DSP tests
+        run: |
+          ./build/dsp_tests 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Sign (ad-hoc)
+        run: |
+          cd "build/NarratorSuite_artefacts/Release"
+          codesign --force --deep --sign - "AU/Narrator Suite.component" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+          codesign --force --deep --sign - "VST3/Narrator Suite.vst3" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+          lipo -info "AU/Narrator Suite.component/Contents/MacOS/Narrator Suite" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Host tests (load the VST3 like a DAW)
+        run: |
+          ./build/host_test_artefacts/Release/host_test "build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Apple AU validation (auval)
+        run: |
+          mkdir -p ~/Library/Audio/Plug-Ins/Components
+          cp -R "build/NarratorSuite_artefacts/Release/AU/Narrator Suite.component" ~/Library/Audio/Plug-Ins/Components/
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          sleep 3
+          auval -v aufx NrSt Tbry 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Package
+        run: |
+          D="dist/Narrator Suite (Mac)"
+          mkdir -p "$D"
+          cp -R "build/NarratorSuite_artefacts/Release/AU/Narrator Suite.component" "$D/"
+          cp -R "build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3" "$D/"
+          cp "installer/Instalovat (Mac).command" "$D/"
+          chmod +x "$D/Instalovat (Mac).command"
+          cp "docs/NAVOD.md" "$D/NAVOD.txt"
+          cd dist && ditto -c -k --keepParent "Narrator Suite (Mac)" "Narrator-Suite-Mac.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Narrator-Suite-Mac
+          path: dist/Narrator-Suite-Mac.zip
+
+      - name: Publish log
+        if: always()
+        run: |
+          mkdir -p /tmp/cilog && cp "$GITHUB_WORKSPACE/ci-log.txt" /tmp/cilog/ 2>/dev/null || echo "no log" > /tmp/cilog/ci-log.txt
+          cd /tmp/cilog && git init -q -b ci-logs-macos && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "macOS log, run ${{ github.run_number }} (${{ job.status }})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-logs-macos
+
+  windows:
+    name: Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: |
+          cmake -B build -A x64 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Build
+        run: |
+          cmake --build build --config Release --target NarratorSuite_VST3 dsp_tests host_test -- -m 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: DSP tests
+        run: |
+          ./build/Release/dsp_tests.exe 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Host tests (load the VST3 like a DAW)
+        run: |
+          ./build/host_test_artefacts/Release/host_test.exe "build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Package
+        run: |
+          D="dist/Narrator Suite (Windows)"
+          mkdir -p "$D"
+          cp -R "build/NarratorSuite_artefacts/Release/VST3/Narrator Suite.vst3" "$D/"
+          cp "installer/Instalovat (Windows).bat" "$D/"
+          cp "docs/NAVOD.md" "$D/NAVOD.txt"
+          cd dist && 7z a -tzip "Narrator-Suite-Windows.zip" "Narrator Suite (Windows)" > /dev/null
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Narrator-Suite-Windows
+          path: dist/Narrator-Suite-Windows.zip
+
+      - name: Publish log
+        if: always()
+        run: |
+          mkdir -p ../cilog && cp "$GITHUB_WORKSPACE/ci-log.txt" ../cilog/ 2>/dev/null || echo "no log" > ../cilog/ci-log.txt
+          cd ../cilog && git init -q -b ci-logs-windows && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "Windows log, run ${{ github.run_number }} (${{ job.status }})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-logs-windows
+
+  release:
+    name: Release
+    needs: [ macos, windows ]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Narrator Suite 1.0.${{ github.run_number }}
+          make_latest: true
+          body: |
+            Hotové soubory ke stažení:
+            - **Narrator-Suite-Mac.zip** – macOS (Apple Silicon i Intel), formáty AU a VST3
+            - **Narrator-Suite-Windows.zip** – Windows 64 bit, formát VST3
+
+            Návod k instalaci a k použití v Pro Tools je v souboru NAVOD.txt uvnitř zipu.
+          files: |
+            dist/Narrator-Suite-Mac.zip
+            dist/Narrator-Suite-Windows.zip

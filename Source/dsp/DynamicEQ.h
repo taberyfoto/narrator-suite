@@ -115,14 +115,9 @@ public:
                 const auto& b = bands[(size_t) lb];
                 FilterType lt = FilterType::BandPass;
                 double lq = std::max (0.3, (double) b.target.q);
-                switch (b.target.type)
-                {
-                    case FilterType::LowCut:
-                    case FilterType::LowShelf:  lt = FilterType::HighCut; lq = 0.7071; break;
-                    case FilterType::HighCut:
-                    case FilterType::HighShelf: lt = FilterType::LowCut;  lq = 0.7071; break;
-                    default: break;
-                }
+                const auto bt = b.target.type;
+                if (bt == FilterType::LowCut || bt == FilterType::LowShelf)        { lt = FilterType::HighCut; lq = 0.7071; }
+                else if (bt == FilterType::HighCut || bt == FilterType::HighShelf) { lt = FilterType::LowCut;  lq = 0.7071; }
                 const auto lc = designSVF (lt, b.target.freq, lq, 0.0, fs);
                 for (int ch = 0; ch < numChannels; ++ch)
                     for (int i = 0; i < len; ++i)
