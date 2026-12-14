@@ -1,0 +1,123 @@
+-- Building for: Visual Studio 18 2026
+-- The C compiler identification is MSVC 19.52.37029.0
+-- The CXX compiler identification is MSVC 19.52.37029.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring juceaide
+-- Building juceaide
+-- Exporting juceaide
+-- Testing juceaide
+-- Finished setting up juceaide
+-- Configuring done (105.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/a/narrator-suite/narrator-suite/build
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  NarratorSuite_rc_lib.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_rc_lib.dir\Release\NarratorSuite_rc_lib.lib
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  Parameters.cpp
+  Presets.cpp
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244: 'initializing': conversion from '_Ty' to '_Ty2', possible loss of data [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         with [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         [ [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:             _Ty=int [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         ] [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         and [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         [ [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:             _Ty2=float [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54): warning C4244:         ] [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+  (compiling source file '../Source/Presets.cpp')
+      C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\utility(277,54):
+      the template instantiation context (the oldest one first) is
+          D:\a\narrator-suite\narrator-suite\Source\Presets.cpp(15,13):
+          see reference to function template instantiation or specialization 'std::pair<juce::String,float>::pair<const juce::String&,int,0>(_Other1,_Other2 &&) noexcept' being compiled
+          with
+          [
+              _Other1=const juce::String &,
+              _Other2=int
+          ]
+              D:\a\narrator-suite\narrator-suite\Source\Presets.cpp(14,21):
+              see the first reference to 'std::pair<juce::String,float>::pair' in 'ns::factoryPresets::<lambda_1>::operator ()'
+  
+  EQGraph.cpp
+  juce_audio_processors.cpp
+  juce_gui_extra.cpp
+  juce_gui_basics.cpp
+D:\a\narrator-suite\narrator-suite\build\_deps\juce-src\modules\juce_gui_basics\juce_gui_basics.cpp(61): warning : This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [D:\a\narrator-suite\narrator-suite\build\NarratorSuite.vcxproj]
+  juce_gui_basics_2.cpp
+  juce_gui_basics_3.cpp
+  juce_gui_basics_4.cpp
+  juce_gui_basics_5.cpp
+  juce_graphics.cpp
+  juce_graphics_Harfbuzz.cpp
+  juce_events.cpp
+  juce_core.cpp
+  juce_core_CompilationTime.cpp
+  juce_data_structures.cpp
+  juce_audio_processors_headless.cpp
+  juce_audio_processors_headless_ara.cpp
+  juce_audio_processors_headless_lv2_libs.cpp
+  juce_audio_basics.cpp
+  juce_audio_utils.cpp
+  juce_audio_formats.cpp
+  juce_audio_devices.cpp
+  juce_graphics_Sheenbidi.c
+  juce_graphics_libjpg_1.c
+  juce_graphics_libjpg_2.c
+  juce_graphics_libjpg_3.c
+  juce_graphics_libpng.c
+  juce_graphics_libwebp_dec.c
+  juce_graphics_libwebp_dsp_dec.c
+  juce_graphics_libwebp_dsp_dec_avx2.c
+  juce_graphics_libwebp_dsp_dec_sse41.c
+  juce_graphics_libwebp_dsp_enc.c
+  juce_graphics_libwebp_dsp_enc_avx2.c
+  juce_graphics_libwebp_dsp_enc_sse41.c
+  juce_graphics_libwebp_enc.c
+  juce_graphics_libwebp_sharpyuv.c
+  juce_graphics_libwebp_utils.c
+  juce_graphics_lunasvg.c
+  juce_core_zlib.c
+  juce_audio_formats_flac_1.c
+  juce_audio_formats_flac_2.c
+  juce_audio_formats_ogg.c
+  juce_audio_formats_opus.c
+  juce_audio_formats_opusfile.c
+  juce_audio_formats_vorbis.c
+  NarratorSuite.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_artefacts\Release\Narrator Suite_SharedCode.lib
+  Building Custom Rule D:/a/narrator-suite/narrator-suite/CMakeLists.txt
+  juce_audio_plugin_client_AAX.cpp
+  juce_audio_plugin_client_AAX_utils.cpp
+  juce_audio_plugin_client_ARA.cpp
+  juce_audio_plugin_client_LV2.cpp
+  juce_audio_plugin_client_Standalone.cpp
+  juce_audio_plugin_client_Unity.cpp
+  juce_audio_plugin_client_VST2.cpp
+  juce_audio_plugin_client_VST3.cpp
+     Creating library D:/a/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.lib and object D:/a/narrator-suite/narrator-suite/build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.exp
+  Generating code
+  Finished generating code
+  NarratorSuite_AAX.vcxproj -> D:\a\narrator-suite\narrator-suite\build\NarratorSuite_artefacts\Release\AAX\Narrator Suite.aaxplugin\Contents\x64\Narrator Suite.aaxplugin
+build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.aaxplugin:
+Contents
+Plugin.ico
+desktop.ini
+
+build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.aaxplugin/Contents:
+x64
+
+build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.aaxplugin/Contents/x64:
+Narrator Suite.aaxplugin
