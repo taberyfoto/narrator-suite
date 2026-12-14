@@ -1,0 +1,15 @@
+# Narrator Suite - udaje pro podepisovani AAX
+# Vypln hodnoty za rovnitkem (bez mezer kolem "="). Udaje dostanes od firmy PACE.
+#
+# Jmeno uctu iLok, ke kteremu PACE priradi podpisovou licenci (prihlasovaci jmeno na ilok.com)
+PACE_ACCOUNT=
+#
+# GUID konfigurace "Wrap Configuration", kterou si vytvoris v aplikaci PACE Central
+# (vypada napr. jako 1A2B3C4D-1234-5678-9ABC-DEF012345678)
+PACE_WCGUID=
+#
+# Mac: nazev certifikatu z Klicenky, napr.  Developer ID Application: Jakub Tabery (ABCDE12345)
+SIGNID_MAC=
+#
+# Windows: otisk (thumbprint) certifikatu, 40 znaku bez mezer
+SIGNID_WIN=

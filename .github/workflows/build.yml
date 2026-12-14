@@ -118,9 +118,88 @@ jobs:
           git add -A && git commit -q -m "Windows log, run ${{ github.run_number }} (${{ job.status }})"
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-logs-windows
 
+  aax-macos:
+    name: AAX for Pro Tools (macOS)
+    runs-on: macos-15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: |
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" -DNS_BUILD_AAX=ON -DNS_BUILD_TESTS=OFF -DNS_BUILD_HOST_TEST=OFF 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Build
+        run: |
+          cmake --build build --config Release --target NarratorSuite_AAX -j4 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Package
+        run: |
+          A="build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.aaxplugin"
+          codesign --force --deep --sign - "$A" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+          lipo -info "$A/Contents/MacOS/Narrator Suite" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+          D="dist/Narrator Suite AAX (Mac)"
+          mkdir -p "$D"
+          cp -R "$A" "$D/"
+          cp "installer/aax/Podepsat AAX (Mac).command" "installer/aax/Instalovat AAX (Mac).command" "installer/aax/podepisovani.txt" "$D/"
+          chmod +x "$D/"*.command
+          cd dist && ditto -c -k --keepParent "Narrator Suite AAX (Mac)" "Narrator-Suite-AAX-Mac.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Narrator-Suite-AAX-Mac
+          path: dist/Narrator-Suite-AAX-Mac.zip
+
+      - name: Publish log
+        if: always()
+        run: |
+          mkdir -p /tmp/cilog && cp "$GITHUB_WORKSPACE/ci-log.txt" /tmp/cilog/ 2>/dev/null || echo "no log" > /tmp/cilog/ci-log.txt
+          cd /tmp/cilog && git init -q -b ci-logs-aax-macos && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "AAX macOS log, run ${{ github.run_number }} (${{ job.status }})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-logs-aax-macos
+
+  aax-windows:
+    name: AAX for Pro Tools (Windows)
+    runs-on: windows-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: |
+          cmake -B build -A x64 -DNS_BUILD_AAX=ON -DNS_BUILD_TESTS=OFF -DNS_BUILD_HOST_TEST=OFF 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Build
+        run: |
+          cmake --build build --config Release --target NarratorSuite_AAX -- -m 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+
+      - name: Package
+        run: |
+          A="build/NarratorSuite_artefacts/Release/AAX/Narrator Suite.aaxplugin"
+          ls -R "$A" 2>&1 | tee -a "$GITHUB_WORKSPACE/ci-log.txt"
+          D="dist/Narrator Suite AAX (Windows)"
+          mkdir -p "$D"
+          cp -R "$A" "$D/"
+          cp "installer/aax/Podepsat AAX (Windows).bat" "installer/aax/Instalovat AAX (Windows).bat" "installer/aax/podepisovani.txt" "$D/"
+          cd dist && 7z a -tzip "Narrator-Suite-AAX-Windows.zip" "Narrator Suite AAX (Windows)" > /dev/null
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Narrator-Suite-AAX-Windows
+          path: dist/Narrator-Suite-AAX-Windows.zip
+
+      - name: Publish log
+        if: always()
+        run: |
+          mkdir -p ../cilog && cp "$GITHUB_WORKSPACE/ci-log.txt" ../cilog/ 2>/dev/null || echo "no log" > ../cilog/ci-log.txt
+          cd ../cilog && git init -q -b ci-logs-aax-windows && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -q -m "AAX Windows log, run ${{ github.run_number }} (${{ job.status }})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-logs-aax-windows
+
   release:
     name: Release
-    needs: [ macos, windows ]
+    needs: [ macos, windows, aax-macos, aax-windows ]
+    if: ${{ always() && needs.macos.result == 'success' && needs.windows.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -138,7 +217,13 @@ jobs:
             - **Narrator-Suite-Mac.zip** – macOS (Apple Silicon i Intel), formáty AU a VST3
             - **Narrator-Suite-Windows.zip** – Windows 64 bit, formát VST3
 
+            - **Narrator-Suite-AAX-Mac.zip / Narrator-Suite-AAX-Windows.zip** – formát AAX přímo pro Pro Tools.
+              Nepodepsaný: funguje jen v Pro Tools Developer, dokud ho nepodepíšeš nástroji PACE (skript je uvnitř).
+
             Návod k instalaci a k použití v Pro Tools je v souboru NAVOD.txt uvnitř zipu.
+          fail_on_unmatched_files: false
           files: |
             dist/Narrator-Suite-Mac.zip
             dist/Narrator-Suite-Windows.zip
+            dist/Narrator-Suite-AAX-Mac.zip
+            dist/Narrator-Suite-AAX-Windows.zip
